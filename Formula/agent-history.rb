@@ -1,15 +1,15 @@
 class AgentHistory < Formula
-  desc "Unified Claude Code and Codex CLI session search"
+  desc "Search Claude Code, Codex CLI, Pi, and Antigravity CLI sessions"
   homepage "https://github.com/YogevKr/agent-history"
-  version "0.1.11"
+  version "0.1.13"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/YogevKr/agent-history/releases/download/v0.1.11/agent-history-v0.1.11-darwin-arm64.tar.gz"
-    sha256 "2f6752464644ecff4a72d982d98a0a4494e18da01bc0aee299bdeef9bc7359e3"
+    url "https://github.com/YogevKr/agent-history/releases/download/v0.1.13/agent-history-v0.1.13-darwin-arm64.tar.gz"
+    sha256 "920ddf073e9448490897d68ac6ac4c9b84c3245dd958362e1dfa94f40f56ef62"
   else
-    url "https://github.com/YogevKr/agent-history/archive/refs/tags/v0.1.11.tar.gz"
-    sha256 "a1d182de4cfc1d23473908fe420ac99d1b8c55c7ae633a42538038f27ef7820a"
+    url "https://github.com/YogevKr/agent-history/archive/refs/tags/v0.1.13.tar.gz"
+    sha256 "c0fbf90af47c6f4577f366dc8a79c673e0c46ce15234f679dbbffa69c9dcaf6b"
   end
 
   depends_on "rust" => :build if OS.linux? || Hardware::CPU.intel?
