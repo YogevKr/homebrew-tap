@@ -14,7 +14,6 @@ jobs:
       matrix:
         formula:
           - agent-history
-          - codexspin
           - draftsx
           - skill-router
           - teamcodex
